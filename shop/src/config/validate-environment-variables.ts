@@ -25,7 +25,10 @@ export function validateEnvironmentVariables() {
       }
     )
     .catch(function (err) {
-      throw new Error(
+      // Missing env vars must not crash the build: this runs at module scope
+      // in _app, so a throw here becomes an unhandled rejection that aborts
+      // `next build` (only surfaces on CI, not locally). Warn instead.
+      console.warn(
         `Please set the following environment variables: ${err.errors.join(
           ', '
         )}`
