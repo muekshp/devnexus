@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "name": "WooCommerce",
+    "slug": "woocommerce",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 2,
+    "name": "E-commerce",
+    "slug": "ecommerce",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 3,
+    "name": "Elementor",
+    "slug": "elementor",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 4,
+    "name": "Laravel",
+    "slug": "laravel",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 5,
+    "name": "Blog",
+    "slug": "blog",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 6,
+    "name": "Magazine",
+    "slug": "magazine",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 7,
+    "name": "Multipurpose",
+    "slug": "multipurpose",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 8,
+    "name": "Crypto",
+    "slug": "crypto",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 9,
+    "name": "Retail",
+    "slug": "retail",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 10,
+    "name": "Education",
+    "slug": "education",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 11,
+    "name": "Landing Page",
+    "slug": "landing-page",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 12,
+    "name": "Lifestyle",
+    "slug": "lifestyle",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 13,
+    "name": "Dashboard",
+    "slug": "dashboard",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 14,
+    "name": "Rental",
+    "slug": "rental",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 15,
+    "name": "Business",
+    "slug": "business",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 16,
+    "name": "modern",
+    "slug": "modern",
+    "icon": null,
+    "image": null,
+    "details": null,
+    "type_id": 3,
+    "language": "en",
+    "translated_languages": []
+  }
+]

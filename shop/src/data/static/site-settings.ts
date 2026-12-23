@@ -4,6 +4,6 @@ import darkModeLogo from '@/assets/images/logo-white.svg';
 export const siteSettings = {
   lightLogo: lightModeLogo,
   darkLogo: darkModeLogo,
-  width: 150,
+  width: 128,
   height: 40,
 };

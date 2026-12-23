@@ -1,6 +1,7 @@
 import type { SearchParamOptions } from '@/types';
 import axios from 'axios';
 import Router from 'next/router';
+import { getMockData, USE_MOCK_API } from '@/data/mock';
 import { getAuthToken, removeAuthToken } from './token.utils';
 
 // TODO: Due to windows timeout was set to 15000
@@ -45,6 +46,15 @@ Axios.interceptors.response.use(
 
 export class HttpClient {
   static async get<T>(url: string, params?: unknown) {
+    if (USE_MOCK_API) {
+      const mock = getMockData(url, (params as Record<string, any>) ?? {});
+      if (mock.matched) {
+        if (mock.notFound) {
+          throw new Error(`Mock API: resource not found at ${url}`);
+        }
+        return mock.data as T;
+      }
+    }
     const response = await Axios.get<T>(url, { params });
     return response.data;
   }

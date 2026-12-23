@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "name": "Fixed",
+    "slug": "fixed",
+    "icon": "FixedIcon",
+    "settings": {
+      "isHome": false,
+      "layoutType": "classic",
+      "productCard": "helium"
+    },
+    "promotional_sliders": {
+      "id": 938,
+      "original": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/934/image-1.png",
+      "thumbnail": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/934/conversions/image-1-thumbnail.jpg"
+    },
+    "banners": [],
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 2,
+    "name": "Liquid",
+    "slug": "liquid",
+    "icon": "LiquidIcon",
+    "settings": {
+      "isHome": false,
+      "layoutType": "classic",
+      "productCard": "helium"
+    },
+    "promotional_sliders": {
+      "id": 939,
+      "original": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/935/image-2.png",
+      "thumbnail": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/935/conversions/image-2-thumbnail.jpg"
+    },
+    "banners": [],
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 3,
+    "name": "Responsive",
+    "slug": "responsive",
+    "icon": "ResponsiveIcon",
+    "settings": {
+      "isHome": false,
+      "layoutType": "classic",
+      "productCard": "helium"
+    },
+    "promotional_sliders": {
+      "id": 940,
+      "original": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/936/image-3.png",
+      "thumbnail": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/936/conversions/image-3-thumbnail.jpg"
+    },
+    "banners": [],
+    "language": "en",
+    "translated_languages": []
+  },
+  {
+    "id": 4,
+    "name": "N/A",
+    "slug": "n-a",
+    "icon": "NoTypeIcon",
+    "settings": {
+      "isHome": false,
+      "layoutType": "classic",
+      "productCard": "helium"
+    },
+    "promotional_sliders": {
+      "id": 941,
+      "original": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/937/image-4.png",
+      "thumbnail": "https://pixarlaravel.s3.ap-southeast-1.amazonaws.com/937/conversions/image-4-thumbnail.jpg"
+    },
+    "banners": [],
+    "language": "en",
+    "translated_languages": []
+  }
+]

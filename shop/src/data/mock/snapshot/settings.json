@@ -1,0 +1,50 @@
+{
+  "id": 1,
+  "options": {
+    "seo": {
+      "ogImage": [],
+      "ogTitle": null,
+      "metaTags": null,
+      "metaTitle": null,
+      "canonicalUrl": null,
+      "ogDescription": null,
+      "twitterHandle": null,
+      "metaDescription": null,
+      "twitterCardType": null
+    },
+    "currency": "INR",
+    "taxClass": 1,
+    "siteTitle": "DevNexus AI",
+    "deliveryTime": [
+      {
+        "title": "On Time",
+        "description": "You'll get it instant"
+      }
+    ],
+    "signupPoints": 0,
+    "siteSubtitle": null,
+    "contactDetails": {
+      "contact": "+161649646591, +5454645431",
+      "socials": [],
+      "website": "https://redq.io/",
+      "location": {
+        "lat": 48.2016556,
+        "lng": 16.3378535,
+        "zip": "1070",
+        "city": "Wien",
+        "state": "Wien",
+        "country": "Austria",
+        "formattedAddress": "Urban-Loritz-Platz, 1070 Wien, Austria"
+      }
+    },
+    "useOtp": false,
+    "minimumOrderAmount": null,
+    "maximumQuestionLimit": 5,
+    "currencyToWalletRatio": 100,
+    "paymentGateway": "stripe",
+    "useMustVerifyEmail": false,
+    "isMultiCommissionRate": false
+  },
+  "created_at": "2022-01-26 17:38:04",
+  "updated_at": "2022-02-23 15:12:26"
+}
